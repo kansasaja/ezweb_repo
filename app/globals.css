@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f5f1e8;
-  --foreground: #111827;
-  --surface: rgba(255, 255, 255, 0.78);
-  --surface-strong: #fffaf2;
-  --line: rgba(17, 24, 39, 0.12);
-  --brand: #0b5d4b;
-  --brand-deep: #083a30;
-  --accent: #d5a74d;
-  --muted: #5d665f;
-  --shadow: 0 24px 80px rgba(7, 26, 21, 0.12);
+  --background: #eef1f5;
+  --foreground: #0f172a;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --line: rgba(15, 23, 42, 0.1);
+  --brand: #0f4c81;
+  --brand-deep: #0b2f4b;
+  --accent: #57a7ff;
+  --muted: #5b6678;
+  --shadow: 0 18px 60px rgba(12, 28, 52, 0.1);
 }
 
 @theme inline {
@@ -42,10 +42,7 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
-  background-image:
-    radial-gradient(circle at top left, rgba(213, 167, 77, 0.18), transparent 32%),
-    radial-gradient(circle at top right, rgba(11, 93, 75, 0.2), transparent 28%),
-    linear-gradient(180deg, #f8f5ef 0%, #f3eee4 48%, #f6f2ea 100%);
+  background-image: linear-gradient(180deg, #eff3f8 0%, #e8edf5 100%);
 }
 
 a {
@@ -73,4 +70,12 @@ a {
     linear-gradient(rgba(255, 255, 255, 0.42) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.42) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+.hero-photo {
+  background-image:
+    linear-gradient(90deg, rgba(6, 18, 35, 0.82) 0%, rgba(9, 28, 51, 0.7) 42%, rgba(9, 28, 51, 0.28) 100%),
+    url("https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80");
+  background-position: center;
+  background-size: cover;
 }

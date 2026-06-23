@@ -1,260 +1,230 @@
+const serviceCards = [
+  {
+    title: "정보통신공사",
+    body: "사무실, 상가, 공장, 공공시설 환경에 맞춘 통신 인프라 시공과 현장 대응을 진행합니다.",
+  },
+  {
+    title: "네트워크 구축",
+    body: "운영 목적과 규모에 맞춰 스위치, 라우터, 케이블링, 장비 배치를 체계적으로 구성합니다.",
+  },
+  {
+    title: "하드웨어 설치",
+    body: "서버, 단말기, 주변기기까지 현장 사용성을 고려해 설치하고 안정적으로 연결합니다.",
+  },
+  {
+    title: "유지보수",
+    body: "구축 이후 점검과 장애 대응, 추가 공사와 교체 지원까지 이어지는 관리 서비스를 제공합니다.",
+  },
+  {
+    title: "제품소개",
+    body: "현장 조건과 예산에 맞는 장비 구성을 제안해 도입 전 검토 부담을 줄여드립니다.",
+  },
+  {
+    title: "구축사례 대응",
+    body: "업무 공간과 산업 현장에 적합한 시공 흐름을 기준으로 실무적인 구축 방향을 안내합니다.",
+  },
+];
+
+const strengths = [
+  "상담부터 시공 후 관리까지 한 흐름으로 진행",
+  "정보통신공사와 장비 구축을 동시에 대응",
+  "납기와 안정성을 함께 고려한 제안",
+  "현장 중심의 빠른 커뮤니케이션",
+];
+
 export default function Home() {
-  const services = [
-    {
-      title: "정보통신공사",
-      body: "사무실, 공장, 상가, 공공시설까지 현장 여건에 맞춘 정보통신 인프라를 설계하고 시공합니다.",
-    },
-    {
-      title: "하드웨어 구축",
-      body: "네트워크 장비, 서버, 단말기, 주변 하드웨어까지 운영 목적에 맞는 장비 구성을 제안하고 구축합니다.",
-    },
-    {
-      title: "유지보수 대응",
-      body: "설치 이후의 점검, 장애 대응, 확장 공사까지 이어지는 실무형 지원으로 운영 부담을 낮춥니다.",
-    },
-  ];
-
-  const strengths = [
-    "현장 중심의 실무 커뮤니케이션",
-    "통신공사와 장비 구축을 아우르는 일괄 대응",
-    "납기와 안정성을 함께 고려한 제안",
-    "상담부터 시공 후 관리까지 한 흐름으로 진행",
-  ];
-
-  const process = [
-    "현장 및 요구사항 확인",
-    "장비 구성과 공사 범위 제안",
-    "시공 및 설치 진행",
-    "점검, 인수, 사후 지원",
-  ];
-
   return (
-    <main className="min-h-screen px-5 py-5 text-slate-900 sm:px-8 lg:px-10">
-      <div className="grid-outline relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] border border-white/60 bg-[rgba(248,244,236,0.78)]">
-        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-brand/12 to-transparent" />
-        <div className="relative">
-          <header className="flex flex-col gap-5 border-b border-line/80 px-6 py-6 sm:px-10 lg:flex-row lg:items-center lg:justify-between lg:px-14">
+    <main className="min-h-screen bg-background text-foreground">
+      <section className="hero-photo relative min-h-[720px] overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(87,167,255,0.28),transparent_22%)]" />
+        <div className="relative mx-auto flex min-h-[720px] max-w-7xl flex-col px-6 pb-14 pt-6 sm:px-10 lg:px-14">
+          <header className="flex flex-col gap-5 text-white lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.36em] text-brand">
+              <p className="text-xs uppercase tracking-[0.35em] text-white/60">
                 EasyWeb Co., Ltd.
               </p>
-              <h1 className="mt-2 text-2xl font-semibold sm:text-3xl">㈜이지웹</h1>
+              <p className="mt-2 text-2xl font-semibold">㈜이지웹</p>
             </div>
-            <div className="flex flex-col gap-3 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end">
-              <a
-                href="tel:0519370030"
-                className="rounded-full border border-line bg-white/70 px-4 py-2 transition hover:border-brand hover:text-brand"
-              >
-                대표전화 051-937-0030
+
+            <nav className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/78">
+              <a href="#company" className="transition hover:text-white">
+                회사소개
               </a>
-              <a
-                href="tel:01066553034"
-                className="rounded-full bg-brand px-4 py-2 font-medium text-white transition hover:bg-brand-deep"
-              >
-                모바일 010-6655-3034
+              <a href="#services" className="transition hover:text-white">
+                사업소개
               </a>
-            </div>
+              <a href="#strength" className="transition hover:text-white">
+                경쟁력
+              </a>
+              <a href="#contact" className="transition hover:text-white">
+                상담문의
+              </a>
+            </nav>
           </header>
 
-          <section className="px-6 pb-8 pt-10 sm:px-10 lg:px-14 lg:pb-12 lg:pt-14">
-            <div className="grid gap-8 lg:grid-cols-[1.4fr_0.8fr] lg:items-end">
-              <div className="space-y-6">
-                <p className="text-sm font-medium uppercase tracking-[0.22em] text-muted">
-                  Information & Hardware Infrastructure
-                </p>
-                <div className="space-y-4">
-                  <h2 className="display-font max-w-4xl text-5xl leading-[0.92] sm:text-6xl lg:text-7xl">
-                    현장에 맞는 정보통신공사와
-                    <br />
-                    하드웨어 구축을
-                    <br />
-                    한 번에 제공합니다.
-                  </h2>
-                  <p className="max-w-2xl text-base leading-8 text-muted sm:text-lg">
-                    ㈜이지웹은 정보통신공사와 하드웨어 구축을 중심으로,
-                    실사용 환경에 맞춘 안정적인 인프라를 제안하고 시공하는
-                    회사입니다. 상담부터 설치, 점검까지 실무적인 대응으로
-                    프로젝트 완성도를 높입니다.
-                  </p>
-                </div>
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <a
-                    href="tel:0519370030"
-                    className="rounded-full bg-slate-950 px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-brand-deep"
-                  >
-                    전화 상담 바로가기
-                  </a>
-                  <a
-                    href="#contact"
-                    className="rounded-full border border-line px-6 py-3 text-center text-sm font-semibold transition hover:border-brand hover:text-brand"
-                  >
-                    문의 정보 보기
-                  </a>
-                </div>
-              </div>
-
-              <aside className="section-card rounded-[1.75rem] border border-white/70 p-6 sm:p-7">
-                <p className="text-xs font-semibold uppercase tracking-[0.28em] text-brand">
-                  Core Focus
-                </p>
-                <div className="mt-6 space-y-4">
-                  <div className="rounded-3xl bg-brand-deep px-5 py-5 text-white">
-                    <p className="text-sm text-white/70">주요 분야</p>
-                    <p className="mt-2 text-2xl font-semibold">정보통신공사</p>
-                  </div>
-                  <div className="rounded-3xl border border-line bg-surface-strong px-5 py-5">
-                    <p className="text-sm text-muted">구축 범위</p>
-                    <p className="mt-2 text-2xl font-semibold">네트워크 · 장비 · 현장 시공</p>
-                  </div>
-                  <div className="rounded-3xl border border-dashed border-brand/30 px-5 py-5">
-                    <p className="text-sm text-muted">상담 문의</p>
-                    <p className="mt-2 text-xl font-semibold">오시호 대표</p>
-                    <p className="mt-1 text-sm text-muted">051-937-0030 / 010-6655-3034</p>
-                  </div>
-                </div>
-              </aside>
-            </div>
-          </section>
-
-          <section className="px-6 pb-8 sm:px-10 lg:px-14">
-            <div className="grid gap-4 md:grid-cols-3">
-              {services.map((service) => (
-                <article
-                  key={service.title}
-                  className="section-card rounded-[1.5rem] border border-white/70 p-6"
+          <div className="flex flex-1 items-center">
+            <div className="max-w-3xl py-16 text-white sm:py-24">
+              <p className="text-sm font-medium uppercase tracking-[0.25em] text-white/62">
+                Reliable ICT Construction Partner
+              </p>
+              <h1 className="mt-6 text-5xl font-semibold leading-[1.04] sm:text-6xl lg:text-7xl">
+                정보통신공사와
+                <br />
+                하드웨어 구축의
+                <br />
+                기준을 세웁니다
+              </h1>
+              <p className="mt-6 max-w-2xl text-base leading-8 text-white/78 sm:text-lg">
+                ㈜이지웹은 현장 중심의 정보통신공사와 하드웨어 구축을 수행하는
+                기업입니다. 설계 검토부터 장비 구성, 시공, 설치, 사후 대응까지
+                실무 흐름에 맞춰 안정적으로 지원합니다.
+              </p>
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="tel:0519370030"
+                  className="rounded-sm bg-brand px-7 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#16629f]"
                 >
-                  <p className="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
-                    Service
-                  </p>
-                  <h3 className="mt-4 text-2xl font-semibold">{service.title}</h3>
-                  <p className="mt-4 text-sm leading-7 text-muted">{service.body}</p>
-                </article>
-              ))}
-            </div>
-          </section>
-
-          <section className="px-6 py-8 sm:px-10 lg:px-14 lg:py-12">
-            <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
-              <div className="rounded-[1.75rem] bg-slate-950 p-8 text-white">
-                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/60">
-                  Why EasyWeb
-                </p>
-                <h3 className="display-font mt-4 text-4xl leading-tight sm:text-5xl">
-                  복잡한 현장도
-                  <br />
-                  실행 가능한 계획으로 정리합니다.
-                </h3>
-                <p className="mt-5 max-w-xl text-sm leading-7 text-white/72">
-                  단순 납품이 아니라 실제 운용 환경을 고려한 공사와 구축을
-                  목표로 합니다. 필요한 범위를 분명히 하고, 현장 여건에 맞는
-                  방식으로 진행해 불필요한 시행착오를 줄입니다.
-                </p>
-              </div>
-
-              <div className="section-card rounded-[1.75rem] border border-white/70 p-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
-                  Strength
-                </p>
-                <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                  {strengths.map((item) => (
-                    <div
-                      key={item}
-                      className="rounded-3xl border border-line bg-white/70 px-5 py-5 text-sm leading-7"
-                    >
-                      {item}
-                    </div>
-                  ))}
-                </div>
+                  대표전화 051-937-0030
+                </a>
+                <a
+                  href="#contact"
+                  className="rounded-sm border border-white/35 px-7 py-3 text-center text-sm font-semibold text-white transition hover:bg-white/10"
+                >
+                  문의정보 보기
+                </a>
               </div>
             </div>
-          </section>
+          </div>
+        </div>
+      </section>
 
-          <section className="px-6 py-8 sm:px-10 lg:px-14 lg:py-12">
-            <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
-              <article className="section-card rounded-[1.75rem] border border-white/70 p-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
-                  About
-                </p>
-                <h3 className="mt-4 text-3xl font-semibold">
-                  신뢰할 수 있는 구축 파트너를 찾는 현장에 맞춥니다.
-                </h3>
-                <p className="mt-5 text-sm leading-8 text-muted">
-                  사무공간, 상업공간, 산업현장 등 다양한 환경에서 필요한
-                  정보통신 설비와 하드웨어 구성을 실무적으로 검토하고,
-                  실제 사용 단계까지 고려해 구축합니다.
-                </p>
-              </article>
+      <section id="company" className="bg-white">
+        <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 sm:px-10 lg:grid-cols-[1.1fr_0.9fr] lg:px-14 lg:py-18">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
+              Company
+            </p>
+            <h2 className="mt-5 text-3xl font-semibold leading-tight sm:text-4xl">
+              성공적인 구축은
+              <br />
+              현장 이해에서 시작됩니다.
+            </h2>
+          </div>
+          <div className="space-y-5 text-sm leading-8 text-muted sm:text-base">
+            <p>
+              ㈜이지웹은 정보통신공사 및 하드웨어 구축을 중심으로, 실제 현장에
+              필요한 설비와 장비를 안정적으로 구성하는 데 집중하고 있습니다.
+            </p>
+            <p>
+              단순한 장비 납품이 아니라 사용 목적, 공간 구조, 유지관리까지 함께
+              고려하여 실행 가능한 구축안을 제안합니다.
+            </p>
+          </div>
+        </div>
+      </section>
 
-              <article className="rounded-[1.75rem] border border-line bg-[linear-gradient(135deg,#fff8eb_0%,#f0f4ef_100%)] p-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
-                  Work Flow
-                </p>
-                <div className="mt-6 grid gap-4 md:grid-cols-2">
-                  {process.map((step, index) => (
-                    <div
-                      key={step}
-                      className="rounded-3xl border border-white/80 bg-white/72 p-5"
-                    >
-                      <p className="text-sm font-semibold text-brand">
-                        0{index + 1}
-                      </p>
-                      <p className="mt-3 text-lg font-medium">{step}</p>
-                    </div>
-                  ))}
-                </div>
-              </article>
+      <section id="services" className="bg-[#f5f7fb]">
+        <div className="mx-auto max-w-7xl px-6 py-14 sm:px-10 lg:px-14 lg:py-18">
+          <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
+                Business Area
+              </p>
+              <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
+                주요 사업영역
+              </h2>
             </div>
-          </section>
+            <p className="max-w-2xl text-sm leading-7 text-muted sm:text-base">
+              정보통신 설비 시공부터 네트워크 및 하드웨어 구성, 유지관리까지
+              연속된 흐름으로 대응합니다.
+            </p>
+          </div>
 
-          <section id="contact" className="px-6 pb-10 pt-8 sm:px-10 lg:px-14 lg:pb-14">
-            <div className="rounded-[2rem] bg-brand-deep px-7 py-8 text-white sm:px-10 sm:py-10">
-              <p className="text-xs font-semibold uppercase tracking-[0.32em] text-white/60">
+          <div className="grid gap-px overflow-hidden rounded-sm border border-line bg-line md:grid-cols-3">
+            {serviceCards.map((card) => (
+              <article key={card.title} className="bg-white p-7 sm:p-8">
+                <div className="flex items-start justify-between gap-4">
+                  <h3 className="text-xl font-semibold">{card.title}</h3>
+                  <span className="text-2xl text-brand/35">+</span>
+                </div>
+                <p className="mt-4 text-sm leading-7 text-muted">{card.body}</p>
+                <div className="mt-8 h-px w-10 bg-brand" />
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="strength" className="bg-white">
+        <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 sm:px-10 lg:grid-cols-[0.85fr_1.15fr] lg:px-14 lg:py-18">
+          <div className="bg-brand-deep px-8 py-10 text-white">
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/60">
+              Why EasyWeb
+            </p>
+            <h2 className="mt-5 text-3xl font-semibold leading-tight sm:text-4xl">
+              구축 과정의
+              <br />
+              복잡함을 줄이고
+              <br />
+              실행력을 높입니다.
+            </h2>
+            <p className="mt-6 text-sm leading-8 text-white/78 sm:text-base">
+              요구사항 정리, 현장 조건 확인, 장비 제안, 시공 후 대응까지 실무에
+              필요한 흐름을 놓치지 않고 이어갑니다.
+            </p>
+          </div>
+
+          <div className="grid gap-px border border-line bg-line sm:grid-cols-2">
+            {strengths.map((item) => (
+              <div key={item} className="bg-white px-7 py-8 text-sm leading-7 text-foreground">
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="bg-[#eef3f9]">
+        <div className="mx-auto max-w-7xl px-6 py-14 sm:px-10 lg:px-14 lg:py-18">
+          <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
                 Contact
               </p>
-              <div className="mt-5 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
-                <div>
-                  <h3 className="display-font text-4xl sm:text-5xl">
-                    정보통신공사와 하드웨어 구축,
-                    <br />
-                    상담부터 시작해보세요.
-                  </h3>
-                  <p className="mt-5 max-w-2xl text-sm leading-8 text-white/78 sm:text-base">
-                    프로젝트 성격과 현장 조건을 알려주시면 필요한 공사 범위와
-                    장비 구성을 함께 검토해드립니다. 빠른 상담이 필요하시면
-                    아래 연락처로 바로 문의하실 수 있습니다.
-                  </p>
-                </div>
-                <div className="rounded-[1.5rem] bg-white/10 p-6 backdrop-blur-sm">
-                  <p className="text-sm text-white/70">대표</p>
-                  <p className="mt-2 text-2xl font-semibold">오시호</p>
-                  <div className="mt-6 space-y-3 text-sm sm:text-base">
-                    <a
-                      href="tel:0519370030"
-                      className="block rounded-2xl border border-white/18 px-4 py-3 transition hover:bg-white/8"
-                    >
-                      051-937-0030
-                    </a>
-                    <a
-                      href="tel:01066553034"
-                      className="block rounded-2xl border border-white/18 px-4 py-3 transition hover:bg-white/8"
-                    >
-                      010-6655-3034
-                    </a>
-                  </div>
-                  <div className="mt-6 rounded-2xl border border-white/18 px-4 py-4">
-                    <p className="text-sm text-white/70">회사 주소</p>
-                    <p className="mt-2 leading-7">
-                      부산 연제구 거제대로 146, 2층
-                      <br />
-                      (거제동)
-                    </p>
-                  </div>
-                </div>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-4xl">
+                정보통신공사와 하드웨어 구축,
+                <br />
+                상담부터 편하게 문의하세요.
+              </h2>
+              <p className="mt-5 max-w-2xl text-sm leading-8 text-muted sm:text-base">
+                프로젝트 개요와 현장 조건을 알려주시면 필요한 범위와 장비
+                구성을 함께 검토해드립니다.
+              </p>
+            </div>
+
+            <div className="grid gap-px border border-line bg-line">
+              <div className="bg-white px-7 py-6">
+                <p className="text-sm text-muted">대표</p>
+                <p className="mt-2 text-2xl font-semibold">오시호</p>
+              </div>
+              <a href="tel:0519370030" className="bg-white px-7 py-6 transition hover:bg-[#f8fbff]">
+                <p className="text-sm text-muted">대표전화</p>
+                <p className="mt-2 text-xl font-semibold">051-937-0030</p>
+              </a>
+              <a href="tel:01066553034" className="bg-white px-7 py-6 transition hover:bg-[#f8fbff]">
+                <p className="text-sm text-muted">모바일</p>
+                <p className="mt-2 text-xl font-semibold">010-6655-3034</p>
+              </a>
+              <div className="bg-white px-7 py-6">
+                <p className="text-sm text-muted">회사주소</p>
+                <p className="mt-2 text-base font-medium leading-8">
+                  부산 연제구 거제대로 146, 2층 (거제동)
+                </p>
               </div>
             </div>
-          </section>
+          </div>
         </div>
-      </div>
+      </section>
     </main>
   );
 }
