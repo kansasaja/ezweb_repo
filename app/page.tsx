@@ -32,6 +32,13 @@ const strengths = [
   "현장 중심의 빠른 커뮤니케이션",
 ];
 
+const stats = [
+  { value: "01", label: "현장 확인" },
+  { value: "02", label: "구성 제안" },
+  { value: "03", label: "시공 진행" },
+  { value: "04", label: "사후 지원" },
+];
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -156,7 +163,7 @@ export default function Home() {
       </section>
 
       <section id="strength" className="bg-white">
-        <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 sm:px-10 lg:grid-cols-[0.85fr_1.15fr] lg:px-14 lg:py-18">
+        <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 sm:px-10 lg:grid-cols-[0.92fr_1.08fr] lg:px-14 lg:py-18">
           <div className="bg-brand-deep px-8 py-10 text-white">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/60">
               Why EasyWeb
@@ -174,12 +181,87 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-px border border-line bg-line sm:grid-cols-2">
-            {strengths.map((item) => (
-              <div key={item} className="bg-white px-7 py-8 text-sm leading-7 text-foreground">
-                {item}
+          <div className="grid gap-6">
+            <div className="grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2">
+              {strengths.map((item) => (
+                <div key={item} className="bg-white px-7 py-8 text-sm leading-7 text-foreground">
+                  {item}
+                </div>
+              ))}
+            </div>
+
+            <div className="grid gap-6 lg:grid-cols-[1fr_0.95fr]">
+              <div className="section-card rounded-[1.75rem] border border-white/70 px-7 py-7">
+                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">
+                  Workflow
+                </p>
+                <div className="mt-6 grid grid-cols-2 gap-4">
+                  {stats.map((item) => (
+                    <div
+                      key={item.label}
+                      className="rounded-3xl border border-line bg-surface-strong px-5 py-5"
+                    >
+                      <p className="text-2xl font-semibold text-brand">{item.value}</p>
+                      <p className="mt-2 text-sm text-muted">{item.label}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
-            ))}
+
+              <div className="relative overflow-hidden rounded-[1.75rem] bg-brand-deep px-7 py-7 text-white">
+                <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(11,47,75,0.92)_0%,rgba(11,47,75,0.78)_55%,rgba(11,47,75,0.56)_100%),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(87,167,255,0.24),transparent_34%)]" />
+                <div className="relative">
+                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/60">
+                  Contact Point
+                </p>
+                <h3 className="mt-4 text-2xl font-semibold leading-tight">
+                  빠른 상담이 필요하시면
+                  <br />
+                  바로 연락주세요.
+                </h3>
+                <div className="relative mt-6 overflow-hidden rounded-[1.5rem] border border-white/10 bg-[linear-gradient(135deg,rgba(255,255,255,0.14)_0%,rgba(255,255,255,0.04)_100%)] p-5">
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(87,167,255,0.22),transparent_30%),linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0))]" />
+                  <div className="absolute -right-8 -top-8 h-28 w-28 rounded-full border border-white/12" />
+                  <div className="absolute -left-6 bottom-0 h-20 w-20 rounded-full border border-white/10" />
+                  <div className="relative flex items-start gap-4">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10">
+                      <svg viewBox="0 0 24 24" className="h-6 w-6 text-white" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 6h16" />
+                        <path d="M4 12h10" />
+                        <path d="M4 18h16" />
+                      </svg>
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-white/90">정보통신 구축 상담</p>
+                      <p className="mt-1 text-sm leading-6 text-white/72">
+                        상담, 시공, 유지보수를 하나의 흐름으로 정리해드립니다.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-4 space-y-3 text-sm">
+                  <a
+                    href="tel:0519370030"
+                    className="block rounded-2xl border border-white/15 bg-white/8 px-4 py-3 transition hover:bg-white/12"
+                  >
+                    051-937-0030
+                  </a>
+                  <a
+                    href="mailto:shoh@ezeb.co.kr"
+                    className="block rounded-2xl border border-white/15 bg-white/8 px-4 py-3 transition hover:bg-white/12"
+                  >
+                    shoh@ezeb.co.kr
+                  </a>
+                </div>
+                <p className="mt-6 text-sm leading-7 text-white/72">
+                  정보통신공사, 하드웨어 구축, 유지보수까지 한 번에 검토하고
+                  싶다면 상담부터 시작해보세요.
+                </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
