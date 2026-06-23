@@ -1,70 +1,39 @@
-# vinext-starter
+# (주)이지웹 홈페이지
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+(주)이지웹의 정보통신공사 및 하드웨어 구축 회사 홈페이지입니다.
 
-## Prerequisites
+## 사이트 정보
 
-- Node.js `>=22.13.0`
+- 회사명: `(주)이지웹`
+- 대표: `오시호`
+- 대표전화: `051-937-0030`
+- 휴대전화: `010-6655-3034`
+- 이메일: `shoh@ezeb.co.kr`
+- 주소: `부산 연제구 거제대로 146, 2층 (거제동)`
 
-## Quick Start
+## 개발
+
+이 저장소는 `Next.js` 기반이며, 현재는 다음 두 가지 실행 경로를 함께 지원합니다.
+
+- `Sites` 배포용 빌드
+- `Vercel` 배포용 `Next.js` 빌드
+
+### 실행
 
 ```bash
-npm install
-npm run dev
+npm ci
 npm run build
+npm run vercel:build
 ```
 
-This starter does not use `wrangler.jsonc`.
+### 주요 파일
 
-## Included Shape
+- [app/page.tsx](./app/page.tsx): 홈페이지 본문
+- [app/globals.css](./app/globals.css): 전역 스타일과 폰트
+- [vercel.json](./vercel.json): Vercel 빌드 설정
+- [VERCEL-DEPLOY.md](./VERCEL-DEPLOY.md): Vercel 및 Ncloud DNS 연결 메모
 
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
+## 배포 메모
 
-## Workspace Auth Headers
-
-OpenAI workspace sites can read the current user's email from
-`oai-authenticated-user-email`.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
-```
-
-## Useful Commands
-
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm run db:generate`: generate Drizzle migrations after schema changes
-
-## Learn More
-
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+- `Sites` 배포는 현재 별도 프로덕션 URL로 운영 중입니다.
+- `Vercel`에 올릴 때는 `npm run vercel:build`를 사용하세요.
