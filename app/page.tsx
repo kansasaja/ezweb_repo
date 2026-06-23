@@ -43,7 +43,7 @@ export default function Home() {
               <p className="text-xs uppercase tracking-[0.35em] text-white/60">
                 EasyWeb Co., Ltd.
               </p>
-              <p className="mt-2 text-2xl font-semibold">㈜이지웹</p>
+              <p className="mt-2 text-2xl font-semibold">(주)이지웹</p>
             </div>
 
             <nav className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/78">
@@ -75,7 +75,7 @@ export default function Home() {
                 기준을 세웁니다
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-8 text-white/78 sm:text-lg">
-                ㈜이지웹은 현장 중심의 정보통신공사와 하드웨어 구축을 수행하는
+                (주)이지웹은 현장 중심의 정보통신공사와 하드웨어 구축을 수행하는
                 기업입니다. 설계 검토부터 장비 구성, 시공, 설치, 사후 대응까지
                 실무 흐름에 맞춰 안정적으로 지원합니다.
               </p>
@@ -112,7 +112,7 @@ export default function Home() {
           </div>
           <div className="space-y-5 text-sm leading-8 text-muted sm:text-base">
             <p>
-              ㈜이지웹은 정보통신공사 및 하드웨어 구축을 중심으로, 실제 현장에
+              (주)이지웹은 정보통신공사 및 하드웨어 구축을 중심으로, 실제 현장에
               필요한 설비와 장비를 안정적으로 구성하는 데 집중하고 있습니다.
             </p>
             <p>
@@ -214,6 +214,13 @@ export default function Home() {
               <a href="tel:01066553034" className="bg-white px-7 py-6 transition hover:bg-[#f8fbff]">
                 <p className="text-sm text-muted">모바일</p>
                 <p className="mt-2 text-xl font-semibold">010-6655-3034</p>
+              </a>
+              <a
+                href="mailto:shoh@ezeb.co.kr"
+                className="bg-white px-7 py-6 transition hover:bg-[#f8fbff]"
+              >
+                <p className="text-sm text-muted">이메일</p>
+                <p className="mt-2 text-xl font-semibold break-all">shoh@ezeb.co.kr</p>
               </a>
               <div className="bg-white px-7 py-6">
                 <p className="text-sm text-muted">회사주소</p>
