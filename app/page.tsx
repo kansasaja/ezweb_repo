@@ -241,6 +241,14 @@ export default function Home() {
                       010-6655-3034
                     </a>
                   </div>
+                  <div className="mt-6 rounded-2xl border border-white/18 px-4 py-4">
+                    <p className="text-sm text-white/70">회사 주소</p>
+                    <p className="mt-2 leading-7">
+                      부산 연제구 거제대로 146, 2층
+                      <br />
+                      (거제동)
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
