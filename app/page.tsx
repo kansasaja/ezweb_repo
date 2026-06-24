@@ -307,7 +307,7 @@ export default function Home() {
               <div className="bg-white px-7 py-6">
                 <p className="text-sm text-muted">회사주소</p>
                 <p className="mt-2 text-base font-medium leading-8">
-                  부산 연제구 거제대로 146, 2층 (거제동)
+                  부산광역시 부산진구 동평로44번길 62-16(당감동) 3층
                 </p>
               </div>
             </div>
